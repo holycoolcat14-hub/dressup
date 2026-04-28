@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dressup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO MODAL -->
+<div id="intro-modal" class="modal">
+  <div class="modal-card intro-card">
+    <h2>
+      Hi! I'm making a character and I need your help on the design. My plan is to
+      take that design and make it in real life!
+      Once you're done, please finalize, name, and submit her.
+      The submission will go to me, and I'll pick from all the final results!
+      Have fun :3
+    </h2>
+    <div class="intro-actions">
+      <button id="start-btn">Start</button>
+    </div>
+  </div>
+</div>
+
+<!-- FINALIZE MODAL -->
+<div id="finalize-modal" class="modal hidden">
+  <div class="modal-card">
+    <h2>What do you want to name this character?</h2>
+    <input
+      id="modal-character-name"
+      type="text"
+      maxlength="15"
+      placeholder="Up to 15 characters"
+      autocomplete="off"
+      spellcheck="false"
+    >
+    <div class="modal-actions">
+      <button onclick="closeFinalizeModal()">Cancel</button>
+      <button onclick="submitFromModal()">Submit</button>
+    </div>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div id="success-modal" class="modal hidden">
+  <div class="modal-card success-card">
+    <h2>Submission sent! 🎀</h2>
+    <div class="success-actions">
+      <button onclick="closeSuccessModal()">OK</button>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div class="app-shell">
+  <div class="app">
+
+    <!-- LEFT: CHARACTER PREVIEW -->
+    <div class="preview">
+      <div class="character">
+        <img id="layer-base"     class="layer" src="./images/base/base.png" alt="">
+        <img id="layer-leggings" class="layer" alt="">
+        <img id="layer-legcuff"  class="layer" alt="">
+        <img id="layer-arms"     class="layer" alt="">
+        <img id="layer-body"     class="layer" alt="">
+        <img id="layer-ruffles"  class="layer" alt="">
+        <img id="layer-side"     class="layer" alt="">
+        <img id="layer-skirt"    class="layer" alt="">
+        <img id="layer-waist"    class="layer" alt="">
+        <img id="layer-chains"   class="layer" alt="">
+        <img id="layer-neck"     class="layer" alt="">
+        <img id="layer-bow"      class="layer" alt="">
+        <img id="layer-hats"     class="layer" alt="">
+        <img id="layer-ears"     class="layer" alt="">
+        <img id="layer-hair"     class="layer" src="./images/Hair/hair.png" alt="">
+        <img id="layer-tophat"   class="layer" alt="">
+      </div>
+    </div>
+
+    <!-- RIGHT: CONTROL PANEL -->
+    <div class="controls">
+
+      <section class="control-section">
+        <h2>Categories</h2>
+        <div id="category-grid" class="category-grid"></div>
+      </section>
+
+      <section class="control-section">
+        <h2>Style</h2>
+        <div id="style-grid" class="thumb-grid"></div>
+      </section>
+
+      <section class="control-section">
+        <h2>Colors</h2>
+        <div id="color-grid" class="color-grid"></div>
+        <div id="color-actions" class="color-actions"></div>
+      </section>
+
+      <section class="control-section">
+        <h2>Options</h2>
+        <button onclick="clearAllAndRefresh()">Clear All</button>
+        <button onclick="randomizeAndRefresh()">Randomize Outfit</button>
+        <button onclick="openFinalizeModal()">Finalize</button>
+      </section>
+
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
