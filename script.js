@@ -1,10 +1,5 @@
-/* ============================================================
-   CONFIG
-   Replace WEBHOOK_URL with your backend endpoint before deploying.
-   Never expose a Discord webhook URL (or any secret) in client-side code.
-   ============================================================ */
 const CONFIG = {
-  WEBHOOK_URL: "/api/submit" // ← point this to your backend
+  WEBHOOK_URL: "/api/submit"
 };
 
 /* ============================================================
